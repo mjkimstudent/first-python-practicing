@@ -1,0 +1,18 @@
+fruit = ["apple", "orange", "mango",  "grape","banana"]
+print(fruit[3])
+print(fruit)
+print(fruit[2:4])
+fruit.remove("orange")
+print(fruit)
+print(len(fruit))
+fruit.append("kiwi")
+print(fruit)
+number = [3, 24, 6, 4, 2, 21]
+print(number)
+number.remove(21)
+number.append(8)
+number.sort()
+print(number)
+print(number)
+number.reverse()
+print(number)
