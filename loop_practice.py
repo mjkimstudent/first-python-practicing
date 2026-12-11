@@ -1,6 +1,10 @@
 a = 1
 for a in range(1, 7):
     print(a)
+    if a == 4
+        continue
+    if a == 6
+        break
 while a < 20:
     print(a)
     a += 2
