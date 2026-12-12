@@ -10,5 +10,4 @@ print("I am " + student['sex'] + ".")
 student["age"] = 14
 print("I am " + str(student['age']) + " years old.")
 student['country'] = "Korea"
-print(student)
 print("I am from " + student['country'] + ".")
